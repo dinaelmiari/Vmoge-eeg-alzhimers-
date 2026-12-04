@@ -92,7 +92,7 @@ Download: https://openneuro.org/datasets/ds004504
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vmoge-eeg-alzheimers.git
+git clone https://github.com/dinaelmiari/vmoge-eeg-alzheimers.git
 cd vmoge-eeg-alzheimers
 pip install -r requirements.txt
 ```
@@ -123,7 +123,7 @@ python preprocessing/prepare_epochs.py \
 
 ### 2. Run full pipeline (5-fold)
 ```bash
-sbatch run_vmogeAD.sh
+sbatch run_ADproject.sh
 ```
 
 ### 3. Evaluate classifier (BL vs AUG)
@@ -148,7 +148,6 @@ Three conditions compared under 5-fold stratified subject-level cross-validation
 |-----------|--------------|---------|
 | **BL** | Real HC + Real AD | Baseline reference |
 | **AUG** | Real HC + Real AD + Synthetic AD | Main experimental condition |
-| ~~TSTR~~ | ~~Real HC + Synthetic AD only~~ | ~~Removed from final evaluation~~ |
 
 **Validation:** Subject-level split — no patient's epochs appear in both training and test. Prevents EEG biometric leakage.
 
